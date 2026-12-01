@@ -53,3 +53,18 @@ footer { padding: 24px 0; margin-top: 40px; border-top: 2px dashed var(--border)
   nav#menu ul { flex-direction: column; gap: 8px; }
   .post-nav { flex-direction: column; }
 }
+
+/* 7. Cute personal touches */
+body { background-image: radial-gradient(var(--border) 2px, transparent 2px); background-size: 28px 28px; }
+.hero { background: var(--surface); border: 2px dashed var(--border); border-radius: 36px; margin: 28px 0 20px; padding: 28px 16px; }
+.hero::after { content: '\2661  made by Reaela  \2661'; display: inline-block; white-space: pre-wrap; margin-top: 14px; padding: 4px 16px; border: 2px solid var(--border); border-radius: 999px; color: var(--accent); font-weight: 600; }
+.logo::before { content: '\2740  '; white-space: pre; }
+.card:nth-child(3n+1) { background: #fff0f4; }
+.card:nth-child(3n+2) { background: #fff8d9; }
+.card:nth-child(3n) { background: #eaf5ff; }
+body.dark .card { background: var(--surface); }
+.card::after { content: 'read more  \2661'; display: block; white-space: pre; margin-top: 12px; color: var(--accent); font-weight: 600; }
+.article { background: var(--surface); border: 2px solid var(--border); border-radius: 28px; padding: 24px; }
+.article h2::before { content: '\2726  '; white-space: pre; color: var(--accent); }
+button:hover { border-color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }
