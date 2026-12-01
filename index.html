@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | My CS Journey</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>My Computer Science Journey</h1>
+      <p>From my first year to on-the-job training.</p>
+    </section>
+
+    <section aria-label="Blog posts">
+      <input type="search" id="search" placeholder="Search posts..." aria-label="Search posts">
+      <div id="filters" class="filters"></div>
+      <div id="post-list" class="grid"></div>
+      <p id="no-results" hidden>No posts match your search.</p>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/layout.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
