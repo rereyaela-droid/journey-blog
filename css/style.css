@@ -118,3 +118,25 @@ body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-even
 }
 @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
 }
+
+/* Theme button icon */
+#theme-btn { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; }
+#theme-btn svg { width: 20px; height: 20px; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Remove the box around the theme button */
+header #theme-btn {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+/* Gentle glow on hover */
+header #theme-btn:hover svg {
+  filter: drop-shadow(0 0 6px var(--accent));
+}
