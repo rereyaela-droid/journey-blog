@@ -17,7 +17,7 @@ document.getElementById('site-header').innerHTML = `
     <a class="logo" href="index.html">My CS Journey</a>
     <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu"><ul>${links}</ul></nav>
-    <button id="theme-btn">Dark mode</button>
+    <button id="theme-btn">🌙</button>
   </div>`;
 
 document.getElementById('site-footer').innerHTML =
@@ -36,7 +36,11 @@ const themeButton = document.getElementById('theme-btn');
 
 function applyTheme(isDark) {
   document.body.classList.toggle('dark', isDark);
-  themeButton.textContent = isDark ? 'Light mode' : 'Dark mode';
+  themeButton.textContent = isDark ? '☀️' : '🌙';
+
+  const label = isDark ? 'Switch to light mode' : 'Switch to dark mode';
+  themeButton.setAttribute('aria-label', label);
+  themeButton.title = label;
 }
 
 let savedTheme = null;
