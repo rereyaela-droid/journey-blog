@@ -77,83 +77,83 @@ const POSTS = [
     id: 'fourth-year',
     title: '4th Year',
     category: '4th Year',
-    summary: '[Write a one-sentence summary]',
+    summary: 'At last, my journey is almost over.',
     sections: [
       {
         heading: 'Which subjects did you take?',
-        text: `[Your answer here]`
+        text: `My 4th year's first sem major subjects includes Human Computer Interaction 2, Software Engineering, and Thesis Writing. `
       },
       {
         heading: 'What projects did you build, and what was your part?',
-        text: `[Your answer here]`
+        text: `So far the projects I have built are my thesis and this blog website. I am the one who coded this blog website and I am also in charge with a little bit of coding and designing of our thesis project since I already handles our thesis paper.`
       },
       {
         heading: 'What was the hardest challenge, and how did you handle it?',
-        text: `[Your answer here]`
+        text: `My hardest challenge this semester was definitely my thesis. I had to do a lot of research and coding for our thesis project. I handled it by managing my time wisely.`
       },
       {
         heading: 'What lessons did you learn?',
-        text: `[Your answer here]`
+        text: `I learned that time management is very important. I also learned that it's important to take breaks and not to overwork yourself.`
       }
     ]
   },
   {
     id: 'ojt-1',
-    title: 'OJT Part 1: Getting Started',
+    title: 'OJT Part 1',
     category: 'OJT',
-    summary: '[Write a one-sentence summary]',
+    summary: 'A new chapter of my journey begins.',
     sections: [
       {
         heading: 'Where did you train, and how did you get in?',
-        text: `[Your answer here]`
+        text: `I trained at Helpline Management Corp. in Silang, Cavite. I got in by passing the face-to-face interview.`
       },
       {
         heading: 'What were your first tasks?',
-        text: `[Your answer here]`
+        text: `Since I'm new to the company, my first tasks were to learn the company's policies and procedures, as well as the tools and software that I will be using.`
       },
       {
         heading: 'What surprised you?',
-        text: `[Your answer here]`
+        text: `The real-world of coding definitely surprised me. I thought that coding is just about writing code, but it's actually more than that. You need to understand the business and the users, and you need to be able to communicate with your team and your clients.`
       }
     ]
   },
   {
     id: 'ojt-2',
-    title: 'OJT Part 2: Doing the Work',
+    title: 'OJT Part 2',
     category: 'OJT',
-    summary: '[Write a one-sentence summary]',
+    summary: 'The beginning of it all.',
     sections: [
       {
         heading: 'Which tasks and tools did you work with?',
-        text: `[Your answer here]`
+        text: `The company uses Laravel as their main framework for web development. I worked with tasks such as bug fixing, feature implementation, and code review, and web development.`
       },
       {
         heading: 'Which problem did you solve, and how?',
-        text: `[Your answer here]`
+        text: `Most problems that I solved were mainly bug fixing and testing website. I put myself in the shoes of the user and tried to find out what the problem was and how to fix it. By doing this, I got complimented by my supervisor and was also called a great Quality Assurance Tester.`
       },
       {
         heading: 'Which CS subjects helped you?',
-        text: `[Your answer here]`
+        text: `I honestly do not know since the real-world and the school world are different, but I can definitely say that some and a mixture of all of my subjects helped me in my OJT.`
       }
     ]
   },
   {
     id: 'ojt-3',
-    title: 'OJT Part 3: Wrapping Up',
+    title: 'OJT Part 3',
     category: 'OJT',
-    summary: '[Write a one-sentence summary]',
+    summary: 'The end of a chapter.',
     sections: [
       {
         heading: 'What did you finish or turn over?',
-        text: `[Your answer here]`
+        text: `I finished A LOT of projects to be honest. My OJT shaped me into a whole new person. My supervisor mostly made me do websites but aside from that a lot of other computer / coding related tasks were given to me. I was able to finish and turn over all of my tasks and projects successfully.`
       },
       {
         heading: 'What feedback did you receive?',
-        text: `[Your answer here]`
+        text: `I received a good feedback. My supervisor even said that I was compatible as an Quality Assurance Tester and that I was a great addition to the team. She said that I was the calm and brain of our team.`
       },
       {
         heading: 'What skills did you gain?',
-        text: `[Your answer here]`
+        text: `I gained a lot of skills in my OJT. I can say that I experienced a lot of things in my OJT rather than learning things in school. I gained skills in web development, bug fixing, testing, and a lot more. I also gained skills in communication and teamwork.`
       }
     ]
   },
@@ -161,19 +161,19 @@ const POSTS = [
     id: 'reflection',
     title: 'Final Reflection',
     category: 'Reflection',
-    summary: '[Write a one-sentence summary]',
+    summary: 'Almost done, but not yet.',
     sections: [
       {
         heading: 'How have you changed since 1st year?',
-        text: `[Your answer here]`
+        text: `I have changed through my years ofexperiences in school and in my OJT. I have learned a lot of things and I have grown as a person. I have learned how to code, how to work in a team, how to communicate effectively, and how to manage my time. I have also learned how to handle stress and pressure.`
       },
       {
         heading: 'What would you tell your 1st-year self?',
-        text: `[Your answer here]`
+        text: `I would tell her, "I know you don't want this course at first, but you will grow to like it. You will learn a lot of things and you will have a lot of experiences. Just keep going and don't give up."`
       },
       {
         heading: 'What comes next for you?',
-        text: `[Your answer here]`
+        text: `This is still a question for me too. I am still figuring out what I want to do after graduation. I am thinking of looking for a job related to my course, but it is also not bad to consideer other options. I will just take it one step at a time and see where life takes me.`
       }
     ]
   }

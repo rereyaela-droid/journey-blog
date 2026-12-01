@@ -14,14 +14,14 @@ const links = NAV_LINKS.map((link) => {
 
 document.getElementById('site-header').innerHTML = `
   <div class="container header-row">
-    <a class="logo" href="index.html">My CS Journey</a>
+    <a class="logo" href="index.html">SE Project</a>
     <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu"><ul>${links}</ul></nav>
     <button id="theme-btn">🌙</button>
   </div>`;
 
 document.getElementById('site-footer').innerHTML =
-  `<p class="container">&copy; ${new Date().getFullYear()} My CS Journey</p>`;
+  `<p class="container">&copy; ${new Date().getFullYear()} Reaela Valeña | BC7DB</p>`;
 
 // Mobile menu: open and close
 const menu = document.getElementById('menu');

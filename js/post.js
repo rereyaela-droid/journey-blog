@@ -17,7 +17,7 @@ if (index === -1) {
   const minutes = Math.max(1, Math.ceil(wordCount / 200));
 
   article.innerHTML = `
-    <span class="tag">${post.category}</span>
+    <span class="tag">Chapter ${index + 1}</span>
     <h1>${post.title}</h1>
     <p><small>${minutes} min read</small></p>
     ${sections}`;

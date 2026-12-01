@@ -117,3 +117,4 @@ body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-even
   .map button { background: transparent; }
 }
 @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+}
