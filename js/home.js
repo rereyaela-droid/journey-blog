@@ -33,7 +33,7 @@ function renderPosts() {
     return `
     <a class="card" href="post.html?id=${post.id}">
       <span class="seal" aria-hidden="true">${chapter}</span>
-      <span class="tag">Chapter ${chapter} / ${post.category}</span>
+      <span class="tag">Chapter ${chapter}</span>
       <h2>${post.title}</h2>
       <p>${post.summary}</p>
       <span class="read">Open the chapter &rarr;</span>
